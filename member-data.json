@@ -23,6 +23,18 @@
     "position": "Member",
     "team": "Design"
   },
+  "24BAC10038": {
+    "id": "24BAC10038",
+    "name": "Eipshita Basuli",
+    "position": "Core Member",
+    "team": "Design"
+  },
+  "24BAI10199": {
+    "id": "24BAI10199",
+    "name": "B Pranit",
+    "position": "Core Member",
+    "team": "Esports(PC)"
+  },
   "24BAI10259": {
     "id": "24BAI10259",
     "name": "Aaryan Maurya",
@@ -40,6 +52,12 @@
     "name": "Kartikeya Agrawal",
     "position": "Lead",
     "team": "Esports (PC)"
+  },
+  "24BCE10570": {
+    "id": "24BCE10570",
+    "name": "Sanidhya Porwal",
+    "position": "Core Member",
+    "team": "Design"
   },
   "24BCE11109": {
     "id": "24BCE11109",
@@ -155,17 +173,53 @@
     "position": "Core Member",
     "team": "Esports(Mobile)"
   },
+  "25BAI10693": {
+    "id": "25BAI10693",
+    "name": "Aryan Raj",
+    "position": "Core Member",
+    "team": "Technical"
+  },
+  "25BAI10797": {
+    "id": "25BAI10797",
+    "name": "Gaurav Tiwari",
+    "position": "Technical",
+    "team": "Technical"
+  },
+  "25BAI10831": {
+    "id": "25BAI10831",
+    "name": "Nek Mohan Mehta",
+    "position": "Core Member",
+    "team": "Social Media"
+  },
   "25BAI11172": {
     "id": "25BAI11172",
     "name": "Jayant Yadav",
     "position": "Core Member",
     "team": "Esports (Mobile)"
   },
+  "25BAI11225": {
+    "id": "25BAI11225",
+    "name": "Priyanshu Choudhary",
+    "position": "Core Member",
+    "team": "Education"
+  },
   "25BAI11261": {
     "id": "25BAI11261",
     "name": "Dhruv Gupta",
     "position": "Core Member",
     "team": "Esports(Mobile)"
+  },
+  "25BAI11302": {
+    "id": "25BAI11302",
+    "name": "Divyansh Mishra",
+    "position": "Core Member",
+    "team": "Esports (Mobile)"
+  },
+  "25BAI11393": {
+    "id": "25BAI11393",
+    "name": "ANKESH RAJ",
+    "position": "Core Member",
+    "team": "Social Media"
   },
   "25BAI11411": {
     "id": "25BAI11411",
@@ -209,10 +263,22 @@
     "position": "Core Member",
     "team": "Esports (PC)"
   },
+  "25BCE10642": {
+    "id": "25BCE10642",
+    "name": "Suyash Singh",
+    "position": "Core Member",
+    "team": "Esports(PC)"
+  },
   "25BCE10699": {
     "id": "25BCE10699",
     "name": "Siddhant Bandil",
     "position": "Lead",
+    "team": "Social Media"
+  },
+  "25BCE10914": {
+    "id": "25BCE10914",
+    "name": "Ritul jain",
+    "position": "Core Member",
     "team": "Social Media"
   },
   "25BCE10933": {
@@ -221,11 +287,23 @@
     "position": "Core Member",
     "team": "PR"
   },
+  "25BCE10959": {
+    "id": "25BCE10959",
+    "name": "Humaid Khan",
+    "position": "Core Member",
+    "team": "Esports(PC)"
+  },
   "25BCE11069": {
     "id": "25BCE11069",
     "name": "S Pratik",
     "position": "Core Member",
     "team": "Esports (PC)"
+  },
+  "25BCE11165": {
+    "id": "25BCE11165",
+    "name": "Afiya Begum",
+    "position": "Core Member",
+    "team": "Design"
   },
   "25BCE11169": {
     "id": "25BCE11169",
@@ -257,6 +335,12 @@
     "position": "Core Member",
     "team": "Esports (PC)"
   },
+  "25BCG10007": {
+    "id": "25BCG10007",
+    "name": "Sidharth",
+    "position": "Core Member",
+    "team": "PR"
+  },
   "25BCG10008": {
     "id": "25BCG10008",
     "name": "Mohit Borekar",
@@ -268,6 +352,12 @@
     "name": "shubham Sharma",
     "position": "Core Member",
     "team": "Esports(PC)"
+  },
+  "25BCG10014": {
+    "id": "25BCG10014",
+    "name": "Kshitij Singh",
+    "position": "Core Member",
+    "team": "PR"
   },
   "25BCG10018": {
     "id": "25BCG10018",
@@ -311,11 +401,23 @@
     "position": "Core Member",
     "team": "Social Media"
   },
+  "25BCY10086": {
+    "id": "25BCY10086",
+    "name": "Ritambhar Advait",
+    "position": "Technical",
+    "team": "Technical"
+  },
   "25BCY10118": {
     "id": "25BCY10118",
     "name": "Abhra Banerjee",
     "position": "Core Member",
     "team": "Esports(PC)"
+  },
+  "25BCY10253": {
+    "id": "25BCY10253",
+    "name": "Ravi kumar",
+    "position": "Core Member",
+    "team": "Technical"
   },
   "25BCY10254": {
     "id": "25BCY10254",
@@ -350,7 +452,7 @@
   "25BSA10171": {
     "id": "25BSA10171",
     "name": "Jivan Deshmukh",
-    "position": "Core Member",
+    "position": "Technical",
     "team": "Technical"
   },
   "25MIM10104": {
@@ -358,6 +460,12 @@
     "name": "Khushboo Vinod Patil",
     "position": "Core Member",
     "team": "Esports(Mobile)"
+  },
+  "25MIP10007": {
+    "id": "25MIP10007",
+    "name": "Ananya Pandey",
+    "position": "Core Member",
+    "team": "Esports(PC)"
   },
   "25MIP10063": {
     "id": "25MIP10063",
@@ -389,6 +497,12 @@
     "position": "Core Member",
     "team": "Education"
   },
+  "26BCE10222": {
+    "id": "26BCE10222",
+    "name": "Kartikey Raj Shukla",
+    "position": "Core Member",
+    "team": "Esports(Mobile)"
+  },
   "26BCE10965": {
     "id": "26BCE10965",
     "name": "Shubhranshu Tiwari",
@@ -418,113 +532,5 @@
     "name": "Anurag prasad",
     "position": "Core Member",
     "team": "Esports(Mobile)"
-  },
-  "25BCE11165": {
-    "id": "25BCE11165",
-    "name": "Afiya Begum",
-    "position": "Core Member",
-    "team": "Design"
-  },
-  "25MIP10007": {
-    "id": "25MIP10007",
-    "name": "Ananya Pandey",
-    "position": "Core Member",
-    "team": "Esports(PC)"
-  },
-  "25BAI11393": {
-    "id": "25BAI11393",
-    "name": "ANKESH RAJ",
-    "position": "Core Member",
-    "team": "Social Media"
-  },
-  "25BAI10693": {
-    "id": "25BAI10693",
-    "name": "Aryan Raj",
-    "position": "Core Member",
-    "team": "Technical"
-  },
-  "24BAI10199": {
-    "id": "24BAI10199",
-    "name": "B Pranit",
-    "position": "Core Member",
-    "team": "Esports(PC)"
-  },
-  "24BAC10038": {
-    "id": "24BAC10038",
-    "name": "Eipshita Basuli",
-    "position": "Core Member",
-    "team": "Design"
-  },
-  "25BAI10797": {
-    "id": "25BAI10797",
-    "name": "Gaurav Tiwari",
-    "position": "Member",
-    "team": "Technical"
-  },
-  "25BCE10959": {
-    "id": "25BCE10959",
-    "name": "Humaid Khan",
-    "position": "Core Member",
-    "team": "Esports(PC)"
-  },
-  "26BCE10222": {
-    "id": "26BCE10222",
-    "name": "Kartikey Raj Shukla",
-    "position": "Core Member",
-    "team": "Esports(Mobile)"
-  },
-  "25BCG10014": {
-    "id": "25BCG10014",
-    "name": "Kshitij Singh",
-    "position": "Core Member",
-    "team": "PR"
-  },
-  "25BAI10831": {
-    "id": "25BAI10831",
-    "name": "Nek Mohan Mehta",
-    "position": "Core Member",
-    "team": "Social Media"
-  },
-  "25BAI11225": {
-    "id": "25BAI11225",
-    "name": "Priyanshu Choudhary",
-    "position": "Core Member",
-    "team": "Education"
-  },
-  "25BCY10253": {
-    "id": "25BCY10253",
-    "name": "Ravi kumar",
-    "position": "Core Member",
-    "team": "Technical"
-  },
-  "25BCY10086": {
-    "id": "25BCY10086",
-    "name": "Ritambhar Advait",
-    "position": "Core Member",
-    "team": "Technical"
-  },
-  "25BCE10914": {
-    "id": "25BCE10914",
-    "name": "Ritul jain",
-    "position": "Core Member",
-    "team": "Social Media"
-  },
-  "24BCE10570": {
-    "id": "24BCE10570",
-    "name": "Sanidhya Porwal",
-    "position": "Core Member",
-    "team": "Design"
-  },
-  "25BCG10007": {
-    "id": "25BCG10007",
-    "name": "Sidharth",
-    "position": "Core Member",
-    "team": "PR"
-  },
-  "25BCE10642": {
-    "id": "25BCE10642",
-    "name": "Suyash Singh",
-    "position": "Core Member",
-    "team": "Esports(PC)"
   }
 }
